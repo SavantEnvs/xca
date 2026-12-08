@@ -1,0 +1,8 @@
+# Extended key usages offered in the certificate dialog
+serverAuth
+clientAuth
+codeSigning
+emailProtection
+timeStamping
+OCSPSigning
+msCodeInd

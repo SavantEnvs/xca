@@ -1,0 +1,11 @@
+project: savantenvs/xca
+target: fuzz-oids
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-oids/testsuite
+
+cmds:
+  - cmd: /mayhem/file_oids @@
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

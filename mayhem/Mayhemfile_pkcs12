@@ -1,0 +1,11 @@
+project: savantenvs/xca
+target: fuzz-pkcs12
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-pkcs12/testsuite
+
+cmds:
+  - cmd: /mayhem/file_pkcs12 @@
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

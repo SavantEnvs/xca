@@ -1,0 +1,12 @@
+project: savantenvs/xca
+target: fuzz-import
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-import/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_import
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen

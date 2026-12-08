@@ -1,0 +1,8 @@
+# Distinguished name entries
+countryName
+stateOrProvinceName
+localityName
+organizationName
+organizationalUnitName
+commonName
+emailAddress

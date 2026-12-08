@@ -1,0 +1,12 @@
+project: savantenvs/xca
+target: fuzz-key
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-key/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_key
+    libfuzzer: true
+    timeout: 10
+    env:
+      QT_QPA_PLATFORM: offscreen
